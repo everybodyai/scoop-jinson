@@ -1,0 +1,45 @@
+{
+    "version": "0.3.1",
+    "description": "An assistant for your desktop: talk with the AI you choose, by voice or by typing, and decide how far it may go",
+    "homepage": "https://jinson.everybodyai.dev",
+    "license": "MIT",
+    "notes": [
+        "Jinson lets an AI act on your computer. You use it at your own risk; read this first:",
+        "https://github.com/everybodyai/jinson/blob/main/DISCLAIMER.md",
+        "This is an alpha, and it has not been tested on a real Windows PC.",
+        "On the first start it downloads about 460 MB to hear and speak with."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/everybodyai/jinson/releases/download/v0.3.1/Jinson-0.3.1-windows-x86_64.zip",
+            "hash": "f9b263a0e4069c3181c97e13eb6998f671d76070a4b574122c982140a08c0769"
+        }
+    },
+    "extract_dir": "Jinson",
+    "bin": [
+        "jinson.exe",
+        "jinson-voice.exe",
+        "jinson-mcp.exe"
+    ],
+    "shortcuts": [
+        [
+            "jinson.exe",
+            "Jinson"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/everybodyai/jinson/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/everybodyai/jinson/releases/download/v$version/Jinson-$version-windows-x86_64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
