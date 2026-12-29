@@ -12,7 +12,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/everybodyai/jinson/releases/download/v0.3.1/Jinson-0.3.1-windows-x86_64.zip",
-            "hash": "f9b263a0e4069c3181c97e13eb6998f671d76070a4b574122c982140a08c0769"
+            "hash": "cc8a4bd81f95419381bb68aed936f51f346c7f2736b973515ef6a3c1e8366566"
         }
     },
     "extract_dir": "Jinson",
