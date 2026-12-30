@@ -8,7 +8,7 @@ the AI you choose, by voice or by typing, and it uses your screen, mouse, files 
 > [disclaimer](https://github.com/everybodyai/jinson/blob/main/DISCLAIMER.md) before you install it.
 
 > [!WARNING]
-> **This is an alpha, and Jinson for Windows has not been tested on a real PC.** It may not start or may not work as
+> **This is an alpha, and Jinson for Windows is partially tested.** It may not start or may not work as
 > described, and its permissions and stop keys may fail.
 
 ## Install
