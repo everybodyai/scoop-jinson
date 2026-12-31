@@ -1,5 +1,5 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "description": "An assistant for your desktop: talk with the AI you choose, by voice or by typing, and decide how far it may go",
     "homepage": "https://jinson.everybodyai.dev",
     "license": "MIT",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/everybodyai/jinson/releases/download/v0.3.2/Jinson-0.3.2-windows-x86_64.zip",
-            "hash": "1554f66fc126fdd56156dff2fb58bfe83e365cc67ebbc99b933654b7774a9da8"
+            "url": "https://github.com/everybodyai/jinson/releases/download/v0.3.3/Jinson-0.3.3-windows-x86_64.zip",
+            "hash": "e313818e94fbd4171ace1a1bf5fa0930194124f0af94cc03e2c6d13b94e5ab4d"
         }
     },
     "extract_dir": "Jinson",
