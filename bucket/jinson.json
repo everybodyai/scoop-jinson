@@ -7,7 +7,7 @@
         "Jinson lets an AI act on your computer. You use it at your own risk; read this first:",
         "https://github.com/everybodyai/jinson/blob/main/DISCLAIMER.md",
         "This is an alpha, and it is partially tested on Windows.",
-        "On the first start it downloads about 460 MB to hear and speak with."
+        "To hear and speak it needs about 460 MB more, downloaded when you press the button for it."
     ],
     "architecture": {
         "64bit": {
